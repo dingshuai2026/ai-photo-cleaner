@@ -1,0 +1,12 @@
+{
+  "name": "ai-photo-cleaner",
+  "version": "1.0.0",
+  "description": "AI 智能清理重复照片工具",
+  "main": "main.py",
+  "scripts": {
+    "start": "python main.py"
+  },
+  "keywords": ["ai", "photo", "duplicate", "cleaner", "imagehash"],
+  "author": "dingshuai2026",
+  "license": "MIT"
+}
